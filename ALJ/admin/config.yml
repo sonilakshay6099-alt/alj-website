@@ -1,0 +1,27 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# This enables local backend testing
+local_backend: true
+
+media_folder: "images"
+public_folder: "images"
+
+collections:
+  - name: "pages"
+    label: "Pages"
+    files:
+      - label: "Website Content & Images"
+        name: "content"
+        file: "data/content.json"
+        fields:
+          - { label: "Hero Subtitle", name: "heroSubtitle", widget: "string" }
+          - { label: "Hero Title", name: "heroTitle", widget: "string" }
+          - { label: "Hero Description", name: "heroDesc", widget: "string" }
+          - { label: "Jadau Cover Photo", name: "jadauCover", widget: "image" }
+          - { label: "Open Jewellery Cover Photo", name: "openCover", widget: "image" }
+          - label: "Jadau Gallery Images"
+            name: "jadauGallery"
+            widget: "list"
+            field: { label: "Image", name: "image", widget: "image" }

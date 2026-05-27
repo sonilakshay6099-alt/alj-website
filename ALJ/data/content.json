@@ -1,0 +1,13 @@
+{
+  "heroSubtitle": "Elegance in Every Detail",
+  "heroTitle": "Timeless Jadau & Open Jewellery",
+  "heroDesc": "Discover the finest craftsmanship that blends tradition with modern allure.",
+  "jadauCover": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&q=80",
+  "openCover": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80",
+  "jadauGallery": [
+    "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80",
+    "https://images.unsplash.com/photo-1599643478524-fb66f7f6f1c1?auto=format&fit=crop&q=80",
+    "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&q=80",
+    "https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?auto=format&fit=crop&q=80"
+  ]
+}

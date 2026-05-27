@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anand Lakshay Jewellers - Exquisite Jadau and Open Jewellery">
+    <title>Anand Lakshay Jewellers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <script type="text/javascript" src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Anand Lakshay Jewellers Logo" class="logo-img">
+                <div class="logo-text-wrapper">
+                    <span class="logo-text">ANAND LAKSHAY</span>
+                    <span class="logo-sub">JEWELLERS</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content fade-in">
+                <p class="hero-subtitle" id="hero-subtitle">Elegance in Every Detail</p>
+                <h1 class="hero-title" id="hero-title">Timeless Jadau & Open Jewellery</h1>
+                <p class="hero-desc" id="hero-desc">Discover the finest craftsmanship that blends tradition with modern allure.</p>
+                <a href="#collections" class="btn btn-primary">Explore Collections</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text slide-up">
+                        <h2>Our Legacy</h2>
+                        <div class="divider"></div>
+                        <p>At <strong>Anand Lakshay Jewellers</strong>, we believe that jewellery is not just an accessory; it is an expression of art, heritage, and personal identity. We specialize in creating masterpieces that tell a story.</p>
+                        <p>With an unwavering commitment to quality and craftsmanship, our artisans pour their heart into every piece of Jadau and Open jewellery, ensuring it becomes a cherished heirloom for generations.</p>
+                    </div>
+                    <div class="about-image slide-up delay-1">
+                        <img src="https://images.unsplash.com/photo-1599643478524-fb66f7f6f1c1?auto=format&fit=crop&q=80" alt="Beautiful gold jewellery">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="collections" class="collections">
+            <div class="container">
+                <div class="section-header slide-up">
+                    <h2>Our Specialities</h2>
+                    <div class="divider center"></div>
+                    <p>Meticulously crafted for those who appreciate true artistry.</p>
+                </div>
+                <div class="collections-grid">
+                    <div class="collection-card slide-up delay-1" style="cursor: pointer;" onclick="openJadauGallery()">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&q=80" alt="Jadau Jewellery" id="jadau-cover">
+                            <div class="card-overlay">
+                                <h3>Jadau Jewellery</h3>
+                                <p class="view-gallery-text">Click to view gallery</p>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <p>Traditional, regal, and intricate. Our Jadau collection brings the royal essence of ancient India into modern elegance.</p>
+                        </div>
+                    </div>
+                    <div class="collection-card slide-up delay-2">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80" alt="Open Jewellery" id="open-cover">
+                            <div class="card-overlay">
+                                <h3>Open Jewellery</h3>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <p>Contemporary, versatile, and stunning. Our open jewellery pieces are designed for the modern connoisseur of fine aesthetics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-box slide-up">
+                    <div class="contact-info">
+                        <h2>Visit Us</h2>
+                        <div class="divider"></div>
+                        <p>Experience the grandeur of our collections in person. Let us help you find the perfect piece that resonates with your style.</p>
+                        <div class="info-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            <span>Narendra Kumar Soni</span>
+                        </div>
+                        <div class="info-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span>+91 9314772334, +91 9079969231</span>
+                        </div>
+                        <div class="info-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <span>info@anandlakshay.com</span>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="4" required></textarea>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="logo.png" alt="Anand Lakshay Jewellers Logo" class="footer-logo">
+                <h3>ANAND LAKSHAY</h3>
+                <p>JEWELLERS</p>
+            </div>
+            <p class="copyright">&copy; 2026 Anand Lakshay Jewellers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Jadau Gallery Modal -->
+    <div id="jadauModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeJadauGallery()">&times;</span>
+            <h2 style="color: var(--color-primary); margin-bottom: 2rem; text-align: center;">Jadau Collection</h2>
+            <div class="modal-gallery">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80" alt="jadau1" id="jadau-img-1">
+                <img src="https://images.unsplash.com/photo-1599643478524-fb66f7f6f1c1?auto=format&fit=crop&q=80" alt="jadau2" id="jadau-img-2">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&q=80" alt="jadau3" id="jadau-img-3">
+                <img src="https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?auto=format&fit=crop&q=80" alt="jadau4" id="jadau-img-4">
+            </div>
+            <p style="text-align: center; margin-top: 1rem; color: #888; font-size: 0.9rem;">(Replace these placeholder images with jadau1.jpg - jadau4.jpg once saved)</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        if (window.netlifyIdentity) {
+            window.netlifyIdentity.on("init", user => {
+                if (!user) {
+                    window.netlifyIdentity.on("login", () => {
+                        document.location.href = "/admin/";
+                    });
+                }
+            });
+        }
+    </script>
+</body>
+</html>
